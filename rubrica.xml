@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rubrica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="rubrica.xsd">
+    <contatto id="1">
+        <nome>Federico</nome>
+        <cognome>Maniglio</cognome>
+        <telefono tipo="mobile">333-1234567</telefono>
+        <telefono tipo="fisso">02-12345678</telefono>
+        <email>federico.maniglio@email.it</email>
+        <indirizzo>
+            <via>Via Roma 10</via>
+            <citta>Milano</citta>
+            <cap>20100</cap>
+        </indirizzo>
+    </contatto>
+    <contatto id="2">
+        <nome>Alberto</nome>
+        <cognome>Costa</cognome>
+        <telefono tipo="mobile">340-9876543</telefono>
+        <email>alberto.costa@email.it</email>
+        <indirizzo>
+            <via>Corso Vittorio Emanuele 25</via>
+            <citta>Roma</citta>
+            <cap>00100</cap>
+        </indirizzo>
+    </contatto>
+    <contatto id="3">
+        <nome>Pierluigi</nome>
+        <cognome>Ziro</cognome>
+        <telefono tipo="mobile">338-5551234</telefono>
+        <telefono tipo="ufficio">06-87654321</telefono>
+        <email>pierluigi.ziro@email.it</email>
+        <indirizzo>
+            <via>Piazza Garibaldi 5</via>
+            <citta>Napoli</citta>
+            <cap>80100</cap>
+        </indirizzo>
+    </contatto>
+    <contatto id="4">
+        <nome>Ivan</nome>
+        <cognome>Viero</cognome>
+        <telefono tipo="mobile">349-7778888</telefono>
+        <email>ivan.viero@email.it</email>
+        <indirizzo>
+            <via>Via Dante 33</via>
+            <citta>Torino</citta>
+            <cap>10100</cap>
+        </indirizzo>
+    </contatto>
+</rubrica>
